@@ -35,6 +35,15 @@ const GH = "https://github.com/SamEthanMathew";
 
 export const projects: Project[] = [
   {
+    title: "Shared Agent Context — Cross-Model Project Memory",
+    categories: ["AI/ML", "SWE"],
+    blurb: "Built a model-agnostic memory layer that lets people and AI agents share project context across chats and tools.",
+    description:
+      "A deployable shared-memory service for teams using different AI systems. The V1 combines OAuth 2.1 identity, private and shared scopes enforced before context compilation, provenance and version history, revocable client access, and a deterministic context-ranking engine. A human-controlled console manages memories and access; agents cannot grant permissions. Supports MCP and REST/OpenAPI over a shared backend.",
+    skills: ["MCP", "OAuth 2.1", "PostgreSQL", "Privacy", "Agent Memory", "Python"],
+    links: [{ label: "GitHub", href: `${GH}/Shared-Agent-Context` }],
+  },
+  {
     title: "Out of Sight — Motion Representations Through Occlusion",
     categories: ["AI/ML", "Data Science"],
     blurb: "Studied how CNN/LSTM models predict hidden motion and which internal representations drive those predictions.",
