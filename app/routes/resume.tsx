@@ -7,7 +7,7 @@ const resumePdf = "/Sam_Mathew_Resume.pdf";
 export function meta({}: Route.MetaArgs) {
   return [
     { title: "Résumé | Sam Mathew" },
-    { name: "description", content: "Sam Ethan Mathew’s software engineering résumé." },
+    { name: "description", content: "Sam Ethan Mathew’s robotics résumé." },
   ];
 }
 
@@ -38,7 +38,7 @@ export default function Resume() {
           </div>
         </header>
         <object
-          aria-label="Sam Ethan Mathew’s software engineering résumé"
+          aria-label="Sam Ethan Mathew’s robotics résumé"
           data={resumePdf}
           type="application/pdf"
           className="block h-[85vh] w-full rounded-sm border border-line bg-paper"
