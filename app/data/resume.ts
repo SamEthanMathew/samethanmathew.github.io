@@ -22,7 +22,7 @@ export const resume = {
     coursework:
       "Operating Systems Concepts, Data Structures, Principles of Imperative Computation, Linear Algebra, Probability & Random Processes, Optimization, Deep Learning, Applied Machine Learning, Discrete Mathematics",
     honors:
-      "MIT Hard Mode (1 of 100 global invitees), CMU ProdHacks (1st Place), Jane Street Estimathon (1st Place)",
+      "MIT Hard Mode (1 of 100 global invitees), CMU ProdHacks (1st Place), Jane Street Estimathon (1st Place), Physical AI Sprint (1st Place, 2026)",
   },
   experience: [
     {
