@@ -41,16 +41,21 @@ const gallery = [
 const work = [
   {
     label: "Research",
-    body: "CMU Robotics Institute, R-PAD Lab under Prof. David Held. Uncertainty-guided world-model adaptation for robotic tool use, validated on a real Franka Panda arm. Paper submitted to CoRL 2026.",
+    body: "CMU Robotics Institute, R-PAD Lab under Prof. David Held. I study how VLM agents diagnose, repair, and verify malfunctioning articulated objects, and how uncertainty-guided world models adapt robot plans.",
   },
   {
-    label: "Engineering",
-    body: "Robotics Simulation Engineer at OpenDroids, porting the R2D3 dual-arm mobile manipulator into NVIDIA Isaac Sim and building the Python control SDK that drives it.",
+    label: "Google Cloud",
+    body: "Worked with CMU ScottyLabs and Google Cloud Databases on pgdelta, a page-level delta refresh tool for AlloyDB Omni. A 50 GB live HammerDB showcase run refreshed in 121 seconds versus 168–181 seconds for pg_basebackup, while transferring fewer gigabytes.",
+  },
+  {
+    label: "Robotics",
+    body: "Ported the R2D3 dual-arm mobile manipulator into NVIDIA Isaac Sim at OpenDroids, and am building a VLM-to-edge teacher–student pipeline for the F1/10th car.",
   },
   {
     label: "Leading",
     body: "Head of AI at ScottyLabs' Labrador Incubator, helping student teams take projects from idea to something that actually runs.",
   },
+
 ];
 
 /**
