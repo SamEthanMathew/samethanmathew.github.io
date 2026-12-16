@@ -342,15 +342,6 @@ export const projects: Project[] = [
     skills: ["In-Play Modeling", "Feature Engineering", "Model Comparison", "Quarto", "Python"],
     links: [],
   },
-  {
-    title: "CMU Dining Waste Audit Tracker",
-    categories: ["Data Science", "SWE"],
-    blurb: "A deployed system for CMU Dining sustainability reps — weekly waste audits, scoring, and a public leaderboard.",
-    description:
-      "A production system for CMU Dining sustainability reps: weekly waste-segregation audits across locations with a private scoring engine and a public tier-based leaderboard, location-extensible without code changes. Scoring-engine design, Recharts visualization, and a Postgres schema with row-level security — with real users in production.",
-    skills: ["Scoring Engine", "Postgres RLS", "Recharts", "TypeScript"],
-    links: [{ label: "GitHub", href: `${GH}/dining-audit-tracker` }],
-  },
 
   // ---------------- SWE ----------------
   {

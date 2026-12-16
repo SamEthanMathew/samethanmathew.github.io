@@ -43,15 +43,6 @@ export const experiences: Experience[] = [
     skills: ["PyTorch", "World Models", "Franka Panda", "Robot Learning", "Python"],
   },
   {
-    short: "CMU Dining",
-    company: "Carnegie Mellon Dining Services",
-    position: "Student Dining Sustainability Coordinator",
-    start: "Dec 2025",
-    end: "Present",
-    description: "I work with student sustainability representatives on waste audits across campus dining locations. I built a tracker so reps can record what they find each week and see how sorting practices change over time.",
-    skills: ["Data Visualization", "PostgreSQL", "Campus Operations"],
-  },
-  {
     short: "ScottyLabs",
     company: "ScottyLabs — Labrador Incubator",
     position: "Head of AI",
