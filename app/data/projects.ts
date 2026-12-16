@@ -34,6 +34,45 @@ export interface Project {
 const GH = "https://github.com/SamEthanMathew";
 
 export const projects: Project[] = [
+  {
+    title: "Out of Sight — Motion Representations Through Occlusion",
+    categories: ["AI/ML", "Data Science"],
+    blurb: "Studied how CNN/LSTM models predict hidden motion and which internal representations drive those predictions.",
+    description:
+      "CMU 11-785 final project. Built a controlled simulator with 40,000 scenes, eight motion families, 64×64 RGB frames, and known hidden trajectories. On fresh flat-motion scenes, transferring 16 layer-three directions carried about 64% of a donor prediction effect, while selected single cells each carried less than 0.2%; the whole layer carried about 68%. The model also reproduced hidden wall rebounds (349 impacts, reported timing error +0.001 s), avoided false bounces in 151 controls, and stayed 0.106 px from a bowl track versus 5.645 px for constant-velocity extrapolation. The complete internal update rule remains unresolved.",
+    skills: ["CNNs", "LSTMs", "Mechanistic Interpretability", "Counterfactual Interventions", "PyTorch"],
+    links: [],
+  },
+  {
+    title: "pgdelta — Page-Level Delta Backup for AlloyDB Omni",
+    categories: ["SWE", "Data Science"],
+    blurb: "Built a PostgreSQL page-hash refresh tool for AlloyDB Omni standby rebuilds, sending only changed 8 KiB pages.",
+    description:
+      "CMU ScottyLabs project in Google Cloud Databases' AlloyDB University Collaboration. pgdelta compares keyed hashes of PostgreSQL pages instead of trusting page LSNs across timeline forks, streams WAL during the copy, and supports configurable workers and TLS. In a 50 GB live HammerDB TPROC-C showcase run, pgdelta refreshed in 121 s versus 168–181 s for pg_basebackup while sending 77 GB versus 117–120 GB between machines. These are workload-specific benchmark results.",
+    skills: ["PostgreSQL", "C", "Python", "Benchmarking", "TLS", "Data Integrity"],
+    links: [{ label: "GitHub", href: "https://github.com/MattyWeee123/pg-delta-backup/" }],
+  },
+  {
+    title: "F1/10th — VLM-to-Edge Driving Policy",
+    categories: ["Robotics", "AI/ML"],
+    blurb: "Building a teacher–student pipeline that distills driving VLM decisions into a small Jetson-ready policy.",
+    description:
+      "Fall 2026 CMU F1/10th research project. The pipeline extracts and synchronizes track data, uses NVIDIA Alpamayo-2 as an offline teacher to label frames with waypoints and maneuvers, then trains and evaluates a compact student policy for ROS2 deployment on the car's Jetson. The repository defines a 5–15M-parameter, 50+ Hz deployment target; those are design targets, not reported on-car results.",
+    skills: ["VLMs", "Knowledge Distillation", "ROS2", "Jetson", "PyTorch", "Autonomous Driving"],
+    links: [{ label: "GitHub", href: `${GH}/f1tenth` }],
+  },
+  {
+    title: "What Decides a UFC Fight? — Statistical Graphics",
+    categories: ["Data Science"],
+    blurb: "Analyzed 7,177 UFC fights to study fight duration, finish patterns, betting odds, and age gaps.",
+    description:
+      "Fall 2026 team project for CMU 36-315, using four questions across 7,177 fights from March 2010 to March 2026. My analysis compared duration profiles across eleven divisions with survival curves and permutation KS tests. The division effect saturated at the top: light heavyweight and heavyweight were statistically indistinguishable (D = 0.047, p = 0.63), while the share reaching the final bell fell from 67% in women's strawweight to 38% in heavyweight.",
+    skills: ["R", "Statistical Graphics", "Survival Analysis", "Permutation Tests", "Data Visualization"],
+    links: [
+      { label: "Report", href: "https://samethanmathew.github.io/36-315-ufc-project/report.html" },
+      { label: "GitHub", href: `${GH}/36-315-ufc-project` },
+    ],
+  },
   // ---------------- AI / ML ----------------
   {
     title: "FieldOps — Multi-Agent MCI Command System",
@@ -117,9 +156,10 @@ export const projects: Project[] = [
     title: "FixIt — Learned Simulation for 3D Object Repair",
     categories: ["AI/ML", "Robotics"],
     privateRepo: true,
-    blurb: "Research workspace training LMs to repair 3D objects via search and backtracking.",
+    blurb: "Studying how vision-language agents repair articulated objects—and why they can lose a repair after finding it.",
     description:
-      "Research workspace built on the CVPR 2022 Fixing Malfunctional Objects codebase (Hong et al., MIT CSAIL) — the base for a Text-FixIt / FixIt RL direction training language models to repair 3D objects via search and backtracking. Point-cloud deep learning (PointNet++ instance segmentation, FlowNet3D scene flow), learned physical dynamics prediction, Hungarian matching, and CUDA extension builds.",
+      "An open-ended study of VLM agents repairing malfunctioning articulated objects in simulation. The latest work builds a geometry-tool harness and a 41-class benchmark, then investigates diagnosis, verification, and stopping. Development runs report 87–94/100 two-fault repairs for Gemini 4 Argon in a feedback-rich regime; an honest pilot reached a repair in 12/30 episodes but ended with one in only 5/30. These results use different feedback conditions and remain preliminary; canonical re-runs and locked-test evaluation are ongoing.",
+
     skills: ["Point Cloud DL", "PointNet++", "Learned Dynamics", "CUDA", "C++", "Python"],
     links: [],
   },
