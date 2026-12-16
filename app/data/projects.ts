@@ -46,9 +46,10 @@ export const projects: Project[] = [
   {
     title: "Out of Sight — Motion Representations Through Occlusion",
     categories: ["AI/ML", "Data Science"],
-    blurb: "Studied how CNN/LSTM models predict hidden motion and which internal representations drive those predictions.",
+    privateRepo: true,
+    blurb: "Can a network predict when a ball will bounce while it is hidden behind an obstacle?",
     description:
-      "CMU 11-785 final project. Built a controlled simulator with 40,000 scenes, eight motion families, 64×64 RGB frames, and known hidden trajectories. On fresh flat-motion scenes, transferring 16 layer-three directions carried about 64% of a donor prediction effect, while selected single cells each carried less than 0.2%; the whole layer carried about 68%. The model also reproduced hidden wall rebounds (349 impacts, reported timing error +0.001 s), avoided false bounces in 151 controls, and stayed 0.106 px from a bowl track versus 5.645 px for constant-velocity extrapolation. The complete internal update rule remains unresolved.",
+      "For CMU 11-785, our team trained a CNN and an LSTM on videos from a simulator with 40,000 scenes. Our best checkpoint predicted the hidden ball’s position with a validation RMSE of 1.55 pixels. I presented the rebound experiments: the model reversed direction on hidden wall impacts and made no false bounces in 151 control scenes. Swapping parts of its recurrent memory between scenes showed that the prediction depends on groups of units. The full update rule remains open.",
     skills: ["CNNs", "LSTMs", "Mechanistic Interpretability", "Counterfactual Interventions", "PyTorch"],
     links: [],
   },
@@ -66,7 +67,7 @@ export const projects: Project[] = [
     categories: ["Robotics", "AI/ML"],
     blurb: "Building a teacher–student pipeline that distills driving VLM decisions into a small Jetson-ready policy.",
     description:
-      "Fall 2026 CMU F1/10th research project. The pipeline extracts and synchronizes track data, uses NVIDIA Alpamayo-2 as an offline teacher to label frames with waypoints and maneuvers, then trains and evaluates a compact student policy for ROS2 deployment on the car's Jetson. The repository defines a 5–15M-parameter, 50+ Hz deployment target; those are design targets, not reported on-car results.",
+      "In AutoDRIVE, we tested whether a driving model trained for full-size vehicles could predict a scale car’s path. With the camera at the nose of the car, Alpamayo-1.5 outperformed our physics baseline in simulation, but took about 0.7 seconds per decision. We’re using the larger model offline to label driving data for a smaller policy that can run on a Jetson.",
     skills: ["VLMs", "Knowledge Distillation", "ROS2", "Jetson", "PyTorch", "Autonomous Driving"],
     links: [{ label: "GitHub", href: `${GH}/f1tenth` }],
   },
@@ -75,12 +76,29 @@ export const projects: Project[] = [
     categories: ["Data Science"],
     blurb: "Analyzed 7,177 UFC fights to study fight duration, finish patterns, betting odds, and age gaps.",
     description:
-      "Fall 2026 team project for CMU 36-315, using four questions across 7,177 fights from March 2010 to March 2026. My analysis compared duration profiles across eleven divisions with survival curves and permutation KS tests. The division effect saturated at the top: light heavyweight and heavyweight were statistically indistinguishable (D = 0.047, p = 0.63), while the share reaching the final bell fell from 67% in women's strawweight to 38% in heavyweight.",
+      "Fall 2026 team project for CMU 36-315, using four questions across 7,177 fights from March 2010 to March 2026. My analysis compared duration profiles across eleven divisions with survival curves and permutation KS tests. Across the full period, 67% of women’s strawweight bouts and 38% of heavyweight bouts reached the final bell. The permutation test found little evidence of a difference between the light heavyweight and heavyweight duration curves (D = 0.047, p = 0.63).",
     skills: ["R", "Statistical Graphics", "Survival Analysis", "Permutation Tests", "Data Visualization"],
     links: [
       { label: "Report", href: "https://samethanmathew.github.io/36-315-ufc-project/report.html" },
-      { label: "GitHub", href: `${GH}/36-315-ufc-project` },
     ],
+  },
+  {
+    title: "Teaching a robot policy to retry a failed experiment",
+    categories: ["Robotics", "AI/ML"],
+    award: "First place, NVIDIA Physical AI Hackathon",
+    blurb: "Our team built a training loop that could change course after a robot policy failed every evaluation.",
+    description: "We trained SmolVLA with LoRA and gave Claude Opus the evaluation results. After a run with zero successful attempts, the teacher revised the prompts and training strategy, then started the next run. That let us study how a failed experiment could guide the next one.",
+    skills: ["SmolVLA", "LoRA", "Robot Learning", "Policy Evaluation"],
+    links: [{ label: "Team write-up", href: "https://www.linkedin.com/posts/sam-mathew-1a9778254_physicalai-robotlearning-vla-activity-7495487204237029376-3DMO" }],
+  },
+  {
+    title: "SafeCircle",
+    categories: ["SWE"],
+    award: "First place, Product Track and People’s Choice, CMU ProdHacks",
+    blurb: "A student can set a check-in time and choose who gets notified if they miss it.",
+    description: "I built SafeCircle with Rushabh Jain and Darren Pinto. The Flutter app keeps location history on the device by default. During an incident, it can share a recent route with trusted contacts and escalate through the student’s chosen groups until someone confirms they are safe.",
+    skills: ["Flutter", "Supabase", "Google Maps"],
+    links: [{ label: "GitHub", href: "https://github.com/RushJ23/Location-sharing-full" }],
   },
   // ---------------- AI / ML ----------------
   {
@@ -162,14 +180,14 @@ export const projects: Project[] = [
     links: [{ label: "GitHub", href: `${GH}/PokerAI-Hackathon-2026` }],
   },
   {
-    title: "FixIt — Learned Simulation for 3D Object Repair",
+    title: "FixIt: repairing articulated objects in simulation",
     categories: ["AI/ML", "Robotics"],
     privateRepo: true,
-    blurb: "Studying how vision-language agents repair articulated objects—and why they can lose a repair after finding it.",
+    blurb: "A simulated cabinet door can be straightened in two moves. How does the agent know when to leave it alone?",
     description:
-      "An open-ended study of VLM agents repairing malfunctioning articulated objects in simulation. The latest work builds a geometry-tool harness and a 41-class benchmark, then investigates diagnosis, verification, and stopping. Development runs report 87–94/100 two-fault repairs for Gemini 4 Argon in a feedback-rich regime; an honest pilot reached a repair in 12/30 episodes but ended with one in only 5/30. These results use different feedback conditions and remain preliminary; canonical re-runs and locked-test evaluation are ongoing.",
+      "We use PyBullet to introduce faults such as a shifted hinge or a misaligned door. A vision-language agent inspects the object, chooses an edit, and sees the result. I study the difference between reaching a working configuration during an episode and leaving the object in that state at the end.",
 
-    skills: ["Point Cloud DL", "PointNet++", "Learned Dynamics", "CUDA", "C++", "Python"],
+    skills: ["PyBullet", "Vision-Language Models", "3D Geometry", "Python"],
     links: [],
   },
 

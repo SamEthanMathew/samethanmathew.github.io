@@ -39,8 +39,17 @@ export const experiences: Experience[] = [
     start: "Dec 2025",
     end: "Present",
     description:
-      "Uncertainty-guided world-model adaptation for robotic tool use under Prof. David Held. Built the pipeline that lets a policy recognize when its own predictions are about to fail and adapt online — validated on a real Franka Panda arm. Paper submitted to CoRL 2026.",
+      "With Prof. David Held’s group, I study how robots can learn from an interaction that goes wrong. Our tool-use work used outcomes from a Franka Panda arm to predict which plan to try next. In FixIt, I study how an agent can tell when it has repaired a simulated object and should stop making changes.",
     skills: ["PyTorch", "World Models", "Franka Panda", "Robot Learning", "Python"],
+  },
+  {
+    short: "CMU Dining",
+    company: "Carnegie Mellon Dining Services",
+    position: "Student Dining Sustainability Coordinator",
+    start: "Dec 2025",
+    end: "Present",
+    description: "I work with student sustainability representatives on waste audits across campus dining locations. I built a tracker so reps can record what they find each week and see how sorting practices change over time.",
+    skills: ["Data Visualization", "PostgreSQL", "Campus Operations"],
   },
   {
     short: "ScottyLabs",

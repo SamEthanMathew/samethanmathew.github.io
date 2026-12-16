@@ -39,20 +39,20 @@ export const currentResearch: ResearchEntry[] = [
     advisor: "Prof. John Dolan",
     period: "Fall 2026 — Present",
     summary:
-      "Building a pipeline that uses NVIDIA Alpamayo-2 as an offline teacher to label driving data, then distills those decisions into a compact student policy for a Jetson-powered F1/10th car. The work spans synchronized ROS bag extraction, waypoint and maneuver labels, student training, simulation evaluation, and ROS2 deployment.",
+      "In AutoDRIVE, we tested whether a driving model trained for full-size vehicles could predict a scale car’s path. With the camera at the nose of the car, Alpamayo-1.5 outperformed our physics baseline in simulation, but took about 0.7 seconds per decision. We’re using the larger model offline to label driving data for a smaller policy that can run on a Jetson.",
     tags: ["Vision-Language Models", "Distillation", "ROS2", "Jetson", "Autonomous Driving"],
-    status: "Pipeline and deployment work in progress; performance figures in the repository are targets, not achieved results.",
+    status: "Next experiment: compare students trained on human laps, teacher labels, and both on a rearranged track.",
     links: [{ label: "GitHub", href: "https://github.com/SamEthanMathew/f1tenth" }],
   },
 ];
 
 export const pastResearch: ResearchEntry[] = [
   {
-    title: "Uncertainty-Guided World-Model Adaptation for Robotic Tool Use",
+    title: "Adapting World Models from VLM Plans for Robotic Tool Use",
     lab: "CMU Robotics Institute — R-PAD Lab",
     period: "2026",
     summary:
-      "The dual-role uncertainty strategy at the core of an uncertainty-guided world-model adaptation method for robotic tool use. A five-model diffusion ensemble plays two roles: it selects the most informative vision-language-model plans to execute during training, and it gates unreliable plans at test time — letting the system adapt an action-conditioned world model from only ~20 plans per task. On a real Franka Panda arm this doubled manipulation success while cutting the physical trials required roughly tenfold.",
+      "A robot can learn from a failed attempt to cut dough if it sees where the blade actually went. We use the outcomes of attempted plans to train a model that predicts what the robot will see next. It then compares candidate plans before acting. On hardware, direct execution and model-guided selection succeeded on 9.3% and 100% of Ball in Ring attempts, 37.3% and 60% on Cut Dough, and 32% and 60% on Reach.",
     tags: [
       "Active Learning",
       "Uncertainty Estimation",
@@ -62,7 +62,8 @@ export const pastResearch: ResearchEntry[] = [
       "Franka Panda",
     ],
     status:
-      "“Uncertainty-Guided Adaptation of World Models from VLM Plans for Robotic Tool Use” — submitted to CoRL 2026 (under review).",
+      "Amber Li, Sam Ethan Mathew, Maxim Likhachev, and David Held. Submitted to ICRA 2027.",
+    links: [{ label: "Project and robot videos", href: "https://vlm-wm-tool-use.github.io/" }],
   },
   {
     title: "Graph-Based Planning for Moving-Target TSP",

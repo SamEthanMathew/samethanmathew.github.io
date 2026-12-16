@@ -13,7 +13,7 @@ export const resume = {
     { label: "samethanmathew.work@gmail.com", href: "mailto:samethanmathew.work@gmail.com" },
     { label: "(669) 269-5144", href: "tel:+16692695144" },
     { label: "github.com/SamEthanMathew", href: "https://github.com/SamEthanMathew" },
-    { label: "linkedin.com/in/sam-mathew", href: "https://linkedin.com/in/sam-mathew" },
+    { label: "linkedin.com/in/sam-mathew-1a9778254", href: "https://linkedin.com/in/sam-mathew-1a9778254" },
   ],
   education: {
     school: "Carnegie Mellon University",
@@ -48,8 +48,8 @@ export const resume = {
       org: "CMU Robotics Institute, R-PAD Lab (advised by Prof. David Held)",
       meta: "Pittsburgh, PA · Jan 2026 — Present",
       bullets: [
-        "Lifted tool-use success from 9% to 100% on a real Franka Panda arm, proven over 20 held-out trials on hardware with no sim-to-real transfer, by adapting a learned action-conditioned diffusion world model online from the outcomes it observed.",
-        "Cut the physical interaction needed to learn a new tool tenfold while doubling success, by using epistemic uncertainty from a five-model diffusion ensemble to decide which vision-language model plans were worth executing on the real robot arm.",
+        "Contributed to the uncertainty strategy that selects which tool-use plans to try on hardware and which predictions to trust when choosing the next action.",
+        "Built and evaluated simulated repair tasks in FixIt to study how vision-language agents locate a fault, correct it, and decide when to stop.",
       ],
     },
     {
@@ -63,6 +63,12 @@ export const resume = {
     },
   ] as ResumeEntry[],
   projects: [
+    {
+      title: "Out of Sight",
+      org: "CMU 11-785, Introduction to Deep Learning",
+      meta: "Fall 2026",
+      bullets: ["Studied motion through occlusion using a CNN and LSTM in a four-person team. Our best checkpoint reached 1.55-pixel validation RMSE on hidden positions. I presented the wall-rebound and curved-track experiments."],
+    },
     {
       title: "Real-Time Voice-Controlled Robot Agent",
       org: "C++, Python, ROS2, Linux",
@@ -94,12 +100,12 @@ export const resume = {
   publications: [
     {
       title:
-        "Uncertainty-Guided Adaptation of World Models from VLM Plans for Robotic Tool Use",
-      org: "Submitted to the 10th Conference on Robot Learning (CoRL 2026) — Under review",
-      meta: "CoRL 2026",
+        "Adapting World Models from VLM Plans for Robotic Tool Use",
+      org: "Amber Li, Sam Ethan Mathew, Maxim Likhachev, David Held",
+      meta: "Submitted to ICRA 2027",
       bullets: [
-        "Doubled real-world manipulation success while cutting the physical trials required tenfold, by pairing a vision-language planner with a learned action-conditioned world model that predicts each plan's outcome before the arm ever executes it on hardware.",
-        "Designed the dual-role uncertainty strategy at the core of the method, by having a five-model diffusion ensemble both select informative plans for training and gate unreliable plans at execution, adapting the world model from about 20 plans per task.",
+        "Trained a world model on the outcomes of successful and failed robot actions, then used it to rank new plans before execution.",
+        "In the hardware study, Ball in Ring success rose from 9.3% with direct plan execution to 100% after adaptation. Cut Dough rose from 37.3% to 60%, and Reach from 32% to 60%.",
       ],
     },
   ] as ResumeEntry[],
