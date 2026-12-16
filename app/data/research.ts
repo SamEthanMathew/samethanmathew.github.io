@@ -23,20 +23,32 @@ export const problemStatements = [
 
 export const currentResearch: ResearchEntry[] = [
   {
-    title: "FixIt",
+    title: "FixIt — Diagnosis, Verification, and Stopping in 3D Repair",
     lab: "CMU Robotics Institute — R-PAD Lab",
     advisor: "Prof. David Held",
-    period: "Dec 2025 — Present",
+    period: "Aug 2026 — Present",
     summary:
-      "FixIt studies how a robot can fix its own mistakes. I'm combining supervised fine-tuning (SFT) and reinforcement learning (RL) over vision-language models and world models so a policy can recognize failure, reason about what went wrong, and repair its plan on the fly.",
-    tags: ["SFT", "RL", "VLMs", "World Models"],
-    status: "In progress · fuller write-up coming soon.",
+      "I study how vision-language agents repair malfunctioning articulated objects through tool use and physical tests. Recent work builds a geometry-tool harness and a 41-class benchmark. Development results show strong repairs when the agent receives feedback about success, while an honest pilot shows a gap between reaching a repair and knowing when to stop. This makes termination and verification central research questions, alongside search.",
+    tags: ["VLM Agents", "Functional Repair", "Benchmarking", "PyBullet", "Termination"],
+    status:
+      "In progress · NeurIPS 2027 paper in preparation; reported results are preliminary and locked-test evaluation is ongoing.",
+  },
+  {
+    title: "F1/10th — Teacher–Student Driving Policies",
+    lab: "CMU Robotics Institute — F1/10th",
+    advisor: "Prof. John Dolan",
+    period: "Fall 2026 — Present",
+    summary:
+      "Building a pipeline that uses NVIDIA Alpamayo-2 as an offline teacher to label driving data, then distills those decisions into a compact student policy for a Jetson-powered F1/10th car. The work spans synchronized ROS bag extraction, waypoint and maneuver labels, student training, simulation evaluation, and ROS2 deployment.",
+    tags: ["Vision-Language Models", "Distillation", "ROS2", "Jetson", "Autonomous Driving"],
+    status: "Pipeline and deployment work in progress; performance figures in the repository are targets, not achieved results.",
+    links: [{ label: "GitHub", href: "https://github.com/SamEthanMathew/f1tenth" }],
   },
 ];
 
 export const pastResearch: ResearchEntry[] = [
   {
-    title: "Active Learning for Tool-Use World Models",
+    title: "Uncertainty-Guided World-Model Adaptation for Robotic Tool Use",
     lab: "CMU Robotics Institute — R-PAD Lab",
     period: "2026",
     summary:
