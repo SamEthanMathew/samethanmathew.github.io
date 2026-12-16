@@ -18,7 +18,7 @@ export const resume = {
   education: {
     school: "Carnegie Mellon University",
     meta: "Pittsburgh, PA · May 2028",
-    degree: "B.S. in Statistics & Machine Learning, Minor in Artificial Intelligence",
+    degree: "B.S. in Statistics & Machine Learning, Additional Major in Artificial Intelligence",
     coursework:
       "Operating Systems Concepts, Data Structures, Principles of Imperative Computation, Linear Algebra, Probability & Random Processes, Optimization, Deep Learning, Applied Machine Learning, Discrete Mathematics",
     honors:
@@ -26,9 +26,18 @@ export const resume = {
   },
   experience: [
     {
+      title: "Engineering Project Contributor, AlloyDB Omni",
+      org: "Google Cloud Databases University Collaboration Program · CMU ScottyLabs",
+      meta: "Pittsburgh, PA · Sep 2026 — Dec 2026",
+      bullets: [
+        "Built pgdelta, a PostgreSQL page-level delta refresh tool for AlloyDB Omni standby rebuilds, using keyed 8 KiB page hashes and WAL streaming to refresh an existing copy after timeline divergence.",
+        "On a 50 GB live HammerDB TPROC-C showcase run, refreshed in 121 seconds versus 168–181 seconds for pg_basebackup and sent 77 GB versus 117–120 GB between machines.",
+      ],
+    },
+    {
       title: "Robotics Learning Researcher",
       org: "OpenDroids",
-      meta: "San Francisco, CA · May 2026 — Present",
+      meta: "San Francisco, CA · May 2026 — Aug 2026",
       bullets: [
         "Ported the R2D3 dual-arm mobile manipulator from Gazebo into NVIDIA Isaac Sim 6.0, rebuilding its full URDF/USD model with PhysX drives, so the team could run high-fidelity contact and whole-body experiments in sim before touching hardware.",
         "Built a Python control SDK for the ported robot, integrating Lula inverse kinematics, motion planning, and real-time collision checking behind one clean interface that runs a complete navigate, grasp, and place mission from a single reusable API call.",
