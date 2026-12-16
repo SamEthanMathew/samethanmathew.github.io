@@ -13,6 +13,16 @@ export interface Experience {
 
 export const experiences: Experience[] = [
   {
+    short: "AlloyDB",
+    company: "Google Cloud Databases — AlloyDB University Collaboration",
+    position: "Engineering Project Contributor, AlloyDB Omni (CMU ScottyLabs)",
+    start: "Sep 2026",
+    end: "Dec 2026",
+    description:
+      "Built pgdelta with the CMU ScottyLabs team: a page-level delta refresh tool for AlloyDB Omni standby rebuilds. It compares keyed hashes of 8 KiB PostgreSQL pages, streams WAL during the copy, and avoids relying on page LSNs when timelines diverge. In a 50 GB live HammerDB TPROC-C showcase run, it refreshed in 121 s versus 168–181 s for pg_basebackup while sending 77 GB versus 117–120 GB. Results are specific to that benchmark run.",
+    skills: ["PostgreSQL", "C", "Python", "TLS", "Benchmarking", "Data Integrity"],
+  },
+  {
     short: "OpenDroids",
     company: "OpenDroids",
     position: "Robotics Simulation Engineer",
